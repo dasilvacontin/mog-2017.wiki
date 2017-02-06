@@ -5,3 +5,8 @@ Welcome to the mog-2017 wiki!
 - Node.js (LTS) / npm (`node --version` y `npm --version`)
 - VSCode (Stable)
 - Chrome
+
+## VSCode Extensions
+
+- vscodeicons
+- EditorConfig
