@@ -8,5 +8,5 @@ Welcome to the mog-2017 wiki!
 
 ## VSCode Extensions
 
-- vscodeicons
+- vscode-icons
 - EditorConfig
