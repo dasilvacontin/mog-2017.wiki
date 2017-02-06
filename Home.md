@@ -13,3 +13,4 @@ Open Extensions tab via click on the left or cmd+shift+P extensions install.
 - vscode-icons
 - 'EditorConfig for VS Code'
 - `⇧⌘P >shell command`
+- Vim (optional)
