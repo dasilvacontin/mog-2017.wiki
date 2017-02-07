@@ -13,14 +13,16 @@ Puedes leer una descripción completa de todas las fields en la [documentación 
 Inicializa el `package.json`. Para nuestro uso, los valores por defecto son suficiente.
 
 
-## `$> npm install --save <package-name>` (shortcut: `$> npm i -S <package-name>`)
+## `$> npm install --save <package-name>`
+> shortcut: `$> npm i -S <package-name>`
 
 Instala un paquete de forma local en la carpeta `./node_modules`, y lo registra en las `dependencies` del `package.json`.
 
 Este comando es el que utilizamos para instalar un paquete `require`rido por código de nuestro programa / servidor / juego. e.g. `express` y `socket.io`.
 
 
-## `$> npm install --save-dev <package-name>` (shortcut: `$> npm i -D <package-name>`)
+## `$> npm install --save-dev <package-name>`
+> shortcut: `$> npm i -D <package-name>`
 
 Instala un paquete de forma local en la carpeta `./node_modules`, y lo registra en las `devDependencies` del `package.json`.
 
