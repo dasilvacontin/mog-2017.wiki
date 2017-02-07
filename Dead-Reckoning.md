@@ -1,4 +1,4 @@
-Ejercicio: los clientes, en vez de enviar su posición actual cada frame, sólo envian un paquete cada vez que su input cambia. El contenido del paquete será [timestamp, x, y, vx, vy, inputs]. Los clientes, a la hora de renderizar, simularán la posición actual de los demás clientes.
+Ejercicio: los clientes, en vez de enviar su posición actual cada frame, sólo envian un paquete cada vez que su input cambia. El contenido del paquete será `[timestamp, x, y, vx, vy, inputs]`. Los clientes, a la hora de renderizar, simularán la posición actual de los demás clientes.
 
 ## Problemas:
 
