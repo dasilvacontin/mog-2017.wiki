@@ -1,0 +1,34 @@
+## `package.json`
+
+Las 'fields' del `package.json` más relevantes para nuestro uso son:
+
+- `scripts` (lista de comandos disponibles para la realización de diversas tareas)
+- `dependencies` (lista de paquetes `require`ridos por nuestro programa / servidor / juego)
+- `devDependencies` (lista de paquetes utilizados para el desarrollo de nuestro código)
+
+Puedes leer una descripción completa de todas las fields en la [documentación de npm](https://docs.npmjs.com/files/package.json). La mayoría de ellas sólo son relevantes para código que se quiera publicar en forma de paquete en npm.
+
+## `$> npm init`
+
+Inicializa el `package.json`. Para nuestro uso, los valores por defecto son suficiente.
+
+
+## `$> npm install --save <package-name>` (shortcut: `$> npm i -S <package-name>`)
+
+Instala un paquete de forma local en la carpeta `./node_modules`, y lo registra en las `dependencies` del `package.json`.
+
+Este comando es el que utilizamos para instalar un paquete `require`rido por código de nuestro programa / servidor / juego. e.g. `express` y `socket.io`.
+
+
+## `$> npm install --save-dev <package-name>` (shortcut: `$> npm i -D <package-name>`)
+
+Instala un paquete de forma local en la carpeta `./node_modules`, y lo registra en las `devDependencies` del `package.json`.
+
+Este comando es el que utilizamos para instalar paquetes que utilizamos para el desarrollo de nuestro código. e.g. `browserify` y `typescript`.
+
+Son `devDependencies` aquellos paquetes que instalamos para utilizar su [CLI](CLI) en los `scripts` del `package.json`, y aquellos que *no* son `require`ridos desde el código de nuestra aplicación. Los tests _no_ son considerados código de la aplicación, y por lo tanto aquellos paquetes que son utilizados sólo en los tests son `devDependencies`.
+
+## Optional
+
+- Add `./node_modules/.bin` to path, to be able to manually execute installed CLIs on the command line:
+`export PATH="./node_modules/.bin:$PATH"`
