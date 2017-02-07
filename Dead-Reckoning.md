@@ -3,4 +3,5 @@ Ejercicio: los clientes, en vez de enviar su posición actual cada frame, sólo 
 ## Problemas:
 
 1. El clock de los ordenadores, no está sincronizado.
+
    Calcular el desfase entre el clock del cliente y del servidor, y ajustar los timestamps antes de enviarlos
