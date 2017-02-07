@@ -6,7 +6,7 @@ Las 'fields' del `package.json` más relevantes para nuestro uso son:
 - `dependencies` (lista de paquetes `require`ridos por nuestro programa / servidor / juego)
 - `devDependencies` (lista de paquetes utilizados para el desarrollo de nuestro código)
 
-Puedes leer una descripción completa de todas las fields en la [documentación de npm](https://docs.npmjs.com/files/package.json). La mayoría de ellas sólo son relevantes para código que se quiera publicar en forma de paquete en npm.
+Puedes leer una descripción completa de todas las fields en la [documentación de npm](https://docs.npmjs.com/files/package.json). La mayoría de ellas sólo son relevantes para código que se quiera publicar en [npm](npm) en forma de paquete.
 
 ## `$> npm init`
 
@@ -32,3 +32,5 @@ Son `devDependencies` aquellos paquetes que instalamos para utilizar su [CLI](CL
 
 - Add `./node_modules/.bin` to path, to be able to manually execute installed CLIs on the command line:
 `export PATH="./node_modules/.bin:$PATH"`
+
+[npm]: http://npmjs.org/
