@@ -1,5 +1,34 @@
 ## `package.json`
 
+e.g.
+
+```json
+{
+  "name": "socket.io-example",
+  "version": "1.0.0",
+  "description": "Shows the basics of using Socket.io",
+  "main": "index.js",
+  "scripts": {
+    "build": "browserify src/game.js -o public/bundle.js",
+    "watch": "chokidar 'src/**/*.js' -c 'npm run build'",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "David da Silva <dasilvacontin@gmail.com>",
+  "license": "MIT",
+  "dependencies": {
+    "@dasilvacontin/keyboard": "^1.0.2",
+    "express": "^4.14.1",
+    "morgan": "^1.8.0",
+    "randomcolor": "^0.4.4",
+    "socket.io": "^1.7.2"
+  },
+  "devDependencies": {
+    "browserify": "^14.0.0",
+    "chokidar-cli": "^1.2.0"
+  }
+}
+```
+
 Las 'fields' del `package.json` más relevantes para nuestro uso son:
 
 - `scripts` (lista de comandos disponibles para la realización de diversas tareas)
@@ -38,7 +67,7 @@ Muestra todos los comandos declarados en la field `scripts` del `package.json`.
 
 ## `$> npm run <script-name>`
 
-Ejecuta el comando especificado, que debería de estar declarado en la field `scripts del `package.json`.
+Ejecuta el comando especificado, que debería de estar declarado en la field `scripts` del `package.json`.
 
 ## Opcional
 
