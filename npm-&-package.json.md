@@ -28,11 +28,14 @@ Instala un paquete de forma local en la carpeta `./node_modules`, y lo registra 
 
 Este comando es el que utilizamos para instalar paquetes que utilizamos para el desarrollo de nuestro código. e.g. `browserify` y `typescript`.
 
-Son `devDependencies` aquellos paquetes que instalamos para utilizar su [CLI](CLI) en los `scripts` del `package.json`, y aquellos que *no* son `require`ridos desde el código de nuestra aplicación. Los tests _no_ son considerados código de la aplicación, y por lo tanto aquellos paquetes que son utilizados sólo en los tests son `devDependencies`.
+Son `devDependencies` aquellos paquetes que instalamos para utilizar su [CLI](CLI) en los `scripts` del `package.json`, y aquellos que *no* son `require`ridos desde el código de nuestra aplicación.
 
-## Optional
+Los tests _no_ son considerados código de la aplicación, y por lo tanto aquellos paquetes que son utilizados sólo en los tests son `devDependencies`.
 
-- Add `./node_modules/.bin` to path, to be able to manually execute installed CLIs on the command line:
-`export PATH="./node_modules/.bin:$PATH"`
+## Opcional
+
+- Añadir `./node_modules/.bin` al [PATH](PATH) para poder ejecutar manualmente aquellas [CLI](CLI)s que vengan incluidas en paquetes instalados: `export PATH="./node_modules/.bin:$PATH"`.
 
 [npm]: http://npmjs.org/
+[CLI]: https://en.wikipedia.org/wiki/Command-line_interface
+[PATH]: https://en.wikipedia.org/wiki/PATH_(variable)
