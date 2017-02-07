@@ -34,9 +34,9 @@ Los tests _no_ son considerados código de la aplicación, y por lo tanto aquell
 
 ## Opcional
 
-1. Añadir `./node_modules/.bin` al [PATH](PATH) para poder ejecutar manualmente aquellas [CLI](CLI)s que vengan incluidas en paquetes instalados
+1. Añadir `./node_modules/.bin` al [PATH](PATH) para poder ejecutar manualmente aquellas [CLI](CLI)s que vengan incluidas en paquetes instalados:
 
-`export PATH="./node_modules/.bin:$PATH"`.
+   `export PATH="./node_modules/.bin:$PATH"`.
 
 [npm]: http://npmjs.org/
 [CLI]: https://en.wikipedia.org/wiki/Command-line_interface
