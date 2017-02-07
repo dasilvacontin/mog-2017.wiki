@@ -1,0 +1,2 @@
+- `npm init`
+- `npm install --save socket.io` (`npm i -S socket.io`)
