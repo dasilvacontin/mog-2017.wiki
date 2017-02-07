@@ -32,6 +32,14 @@ Son `devDependencies` aquellos paquetes que instalamos para utilizar su [CLI](CL
 
 Los tests _no_ son considerados código de la aplicación, y por lo tanto aquellos paquetes que son utilizados sólo en los tests son `devDependencies`.
 
+## `$> npm run`
+
+Muestra todos los comandos declarados en la field `scripts` del `package.json`.
+
+## `$> npm run <script-name>`
+
+Ejecuta el comando especificado, que debería de estar declarado en la field `scripts del `package.json`.
+
 ## Opcional
 
 1. Añadir `./node_modules/.bin` al [PATH](PATH) para poder ejecutar manualmente aquellas [CLI](CLI)s que vengan incluidas en paquetes instalados:
