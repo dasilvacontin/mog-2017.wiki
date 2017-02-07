@@ -4,7 +4,7 @@ The basic solution starts by projecting into the future using linear physics:
 
 ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/14852f7657ad848d32b8d75bb9cbbbbf17783e4b)
 
-This formula is used to move the object until a new update is received over the network. At that point, the problem is that there are now two kinematic states: the currently estimated position and the just received, actual position. Resolving these two states in a believable way can be quite complex. One approach is to create a curve (ex cubic Bézier splines, centripetal Catmull–Rom splines, and Hermite curves)[12] between the two states while still projecting into the future. Another technique is to use projective velocity blending, which is the blending of two projections (last known and current) where the current projection uses a blending between the last known and current velocity over a set time.
+This formula is used to move the object until a new update is received over the network. At that point, the problem is that there are now two kinematic states: the currently estimated position and the just received, actual position. Resolving these two states in a believable way can be quite complex. One approach is to create a curve (ex cubic Bézier splines, centripetal Catmull–Rom splines, and Hermite curves) between the two states while still projecting into the future. Another technique is to use projective velocity blending, which is the blending of two projections (last known and current) where the current projection uses a blending between the last known and current velocity over a set time.
 
 [Source](https://en.wikipedia.org/wiki/Dead_reckoning#Dead_reckoning_for_networked_games)
 
