@@ -12,6 +12,6 @@ Drawings: https://drive.google.com/open?id=0B-0tXRBILQxydWtYQ0N1RjNOajg
 
 - [Zerg-Pulse](https://github.com/Qu4k3/zerg-pulse) by @Qu4k3 - [Test](http://zerg-pulse.herokuapp.com) (unfinished)
 
-- [Tank.io](https://github.com/didix16/dead-reckoning-test) by @didix16 - [Test] (https://didix16-tank-io.herokuapp.com/) (Finishing...)
+- [Tank.io](https://github.com/didix16/dead-reckoning-test) by @didix16 - [Play] (https://didix16-tank-io.herokuapp.com/) (Playable)
 
 - [Yasuo Simulator](https://github.com/wextia/vga-html5-final-project) by @wextia - [Play](http://yasuo-simulator.herokuapp.com/) - **GLORIOUS**
